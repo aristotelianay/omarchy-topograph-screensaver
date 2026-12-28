@@ -1,5 +1,8 @@
 # Topograph — Omarchy Screensaver
 
+![Topograph — Omarchy Screensaver](docs/preview.gif)
+
+
 Procedural quintic-Perlin elevation cartography with screen-space `fwidth` contour isolines and a travelling elevation-stratum highlight pulse. Adapts automatically to every Omarchy theme — deep anodized relief in dark themes and directional swisstopo cotton-paper hill-shading in light themes.
 
 ## Install & Pick (`Omarchy edge` — Native Idle Screensaver)
